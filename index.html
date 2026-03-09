@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 2</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<header>
+    <h1>Formulário de Cadastro</h1>
+</header>
+
+<body>
+     <div class="container">
+         <fieldset>
+             <label for="nome">Nome Completo: </label>
+             <input type="text" id="nome"size="38">
+             <br><br>
+
+             <label for="CPF">CPF:</label>
+             <input  
+                 type="text"
+                 id="CPF"
+                 name="CPF"
+                 maxlength="14"
+                 pattern="\d{14}"
+                 inputmode="numeric"
+                 placeholder="Ex:000.000.000-00">
+
+          <label for="data de nascimeto">Nascimento</label>
+          <input type="date" id="data de nascimento" name="DATA DE NASCIMENTO"><br><br>
+
+          <label for="genero">Gênero:</label>
+          <select id="genero" name="genero">
+             <option value="" disabled selected>Selecione uma opção</option>
+             <option value="Mulher">Mulher</option>
+             <option value="Homem">Homem</option>
+             <option value="Prefiro não responder">Prefiro não responder</option>
+           </select>
+           </fieldset>
+<br><br>     
+            <fieldset>
+             <label for="endereco">Endereço:</label>
+             <input type="text" id="ENDEREÇO" name="endereço" size="30"></input>
+           
+           
+             <lable for="N°">N°</lable>
+             <input type="number" id="N°" name="N°" style="width:60px;"></input>
+<br><br>
+             <lable for="bairro">Bairro:</lable>
+             <input type="text" id="Bairro onde mora" name="BAIRRO" size="40'">
+<br><br>
+             <lable for="cep">CEP:</lable>
+             <input type="text" id="Cep da sua cidade" name="CEP" size="10"
+             placeholder="Ex:00.000-000">
+
+             <lable for="complemento">Complemento:</lable>
+             <input type="text" id="complemento da sua casa" name="COMPLEMENTO"
+             placeholder="(Opcional)">
+             <br><br>
+        </fieldset>
+ <br><br>       
+        <fieldset>
+             <label for="email">E-MAIL:</label>
+             <input type="text" id="email" name="E-MAIL"  size=""           
+             placeholder="username@email.com"><br><br>
+
+             <label for="nmr">Telefone:</label>
+             <input type="text" id="nmr" name="TELEFONE"
+             placeholder="Ex:(71) 9 9999-9999"
+             pattern="\d{11}"
+             inputmode="numeric"
+             maxlength="11">
+             <br><br>
+
+             <label for="pwd">Senha:</label>
+             <input type="password" id="pwd" name="SENHA"
+             placeholder="Digite uma senha forte">
+        </fieldset>
+<br><br>
+        <fieldset>
+             <p>
+                <h4>
+                    Deseja adcionar alguma observação? Escreva abaixo.
+                </h4>
+             </p>
+             <textarea
+                  name="text" rows="5" cols="60">
+             </textarea>
+             </fieldset>
+             <br><br>
+</main>
+        <fieldset>
+             <label for="aceito">
+                <strong>Aceita que as informações fornecidas acima sejam usadas para fins informativos?</strong>
+              </label><br>
+             
+              <input type="checkbox" id="aceito" name="aceito" value="Sim, aceito">
+              <span>Sim, aceito.</span>
+        </fieldset>
+<br><br>
+    <div class="botao">
+    <button type="submit">Enviar</button>
+    </div>
+    </form>
+</body>
+</html>
+
